@@ -1,0 +1,17 @@
+#Mon Jun 22 10:03:03 CEST 2026
+bluej.teamsettings.git.branch=
+bluej.teamsettings.git.protocol=https
+bluej.teamsettings.git.repositoryPrefix=/git/b1a2acfa-6980-4fe3-97d4-1dff8a55a107.git
+bluej.teamsettings.git.server=ape.agile-schule.de
+bluej.teamsettings.ignore1=.*\\.class
+bluej.teamsettings.ignore2=bluej\\.pkh
+bluej.teamsettings.ignore3=team\\.defs
+bluej.teamsettings.ignore4=.*\\.ctxt
+bluej.teamsettings.ignore5=.*\\~
+bluej.teamsettings.ignore6=.*\\\#
+bluej.teamsettings.ignore7=.*\\\#backup
+bluej.teamsettings.ignore8=\\.DS_Store
+bluej.teamsettings.user=b1a2acfa_Julian
+bluej.teamsettings.vcs=git
+bluej.teamsettings.yourEmail=julian.stratmann1@whg-student.de
+bluej.teamsettings.yourName=julian

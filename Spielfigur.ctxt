@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=Spielfigur
+comment0.text=\r\n\ Beschreiben\ Sie\ hier\ die\ Klasse\ Spielfigur.\r\n\ \r\n\ @author\ (julian\ und\ johanna)\ \r\n\ @version\ (ka\ bro)\r\n
+comment1.params=startX\ startY\ farbe
+comment1.target=Spielfigur(int,\ int,\ java.lang.String)
+comment2.params=x\ y
+comment2.target=void\ setzePosition(int,\ int)
+comment3.params=
+comment3.target=void\ wurdeGeklickt()
+numComments=4
